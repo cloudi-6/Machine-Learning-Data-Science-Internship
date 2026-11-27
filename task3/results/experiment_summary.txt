@@ -1,0 +1,8 @@
+TASK 3: CUSTOMER CHURN CLASSIFICATION
+
+Dataset shape: (7043, 21)
+Model evaluated: Random Forest
+XGBoost status: Skipped - unavailable
+
+        Model  Accuracy  Precision   Recall  F1 Score  ROC-AUC
+Random Forest   0.77005   0.559242 0.631016  0.592965 0.822364

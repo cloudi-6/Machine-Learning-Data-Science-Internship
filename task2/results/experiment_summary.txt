@@ -1,0 +1,18 @@
+CALIFORNIA HOUSING REGRESSION BENCHMARK
+=============================================
+
+Dataset shape: (20640, 15)
+Training samples: 16512
+Testing samples: 4128
+
+Best Ridge parameters:
+{'alpha': 1}
+
+Best Lasso parameters:
+{'alpha': 1}
+
+MODEL PERFORMANCE
+     Model         RMSE          MAE  R2 Score
+       OLS 68845.001650 49458.665498  0.638309
+Ridge (L2) 68853.327446 49465.154907  0.638221
+Lasso (L1) 68846.194506 49459.597652  0.638296

@@ -1,0 +1,14 @@
+Feature,VIF
+total_bedrooms,34.3721399514505
+households,34.07247090542934
+total_rooms,17.94069614787885
+latitude,9.584856209880837
+longitude,9.24357128009415
+population,6.708392867310042
+median_income,2.8599160776126813
+bedrooms_per_room,2.75925474549149
+rooms_per_household,1.7380225245061043
+income_rooms_interaction,1.4630756501476894
+housing_median_age,1.2656645166467502
+income_age_interaction,1.067136094114452
+population_per_household,1.066585417982561

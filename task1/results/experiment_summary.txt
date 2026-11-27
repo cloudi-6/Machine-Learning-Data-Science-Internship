@@ -1,0 +1,13 @@
+IRIS CLASSIFICATION EXPERIMENT
+========================================
+
+Dataset samples: 150
+Number of features: 4
+Training samples: 120
+Testing samples: 30
+
+MODEL PERFORMANCE
+              Model  Accuracy  Precision   Recall  F1-score
+Logistic Regression  0.933333   0.933333 0.933333  0.933333
+      Decision Tree  0.933333   0.933333 0.933333  0.933333
+

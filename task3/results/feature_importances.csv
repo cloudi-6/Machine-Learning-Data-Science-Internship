@@ -1,0 +1,11 @@
+Feature,Importance
+num__TotalCharges,0.14269627314609704
+num__tenure,0.13166350220244394
+num__MonthlyCharges,0.12240687489766498
+cat__Contract_Month-to-month,0.07145868576341283
+cat__OnlineSecurity_No,0.036328843148665545
+cat__Contract_Two year,0.035919008195537554
+cat__TechSupport_No,0.03111822659029404
+cat__PaymentMethod_Electronic check,0.02891614577383306
+cat__InternetService_Fiber optic,0.028004408897784258
+cat__OnlineBackup_No,0.016932327335746154
